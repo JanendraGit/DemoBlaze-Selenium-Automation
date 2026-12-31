@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Demoblaze Suite">
+    <test name="All Tests">
+        <classes>
+            <class name="com.demoblaze.tests.LoginTest"/>
+            <class name="com.demoblaze.tests.ProductTest"/>
+            <class name="com.demoblaze.tests.CartTest"/>
+            <class name="com.demoblaze.tests.OrderTest"/>
+            <class name="com.demoblaze.tests.ContactTest"/>
+            <class name="com.demoblaze.tests.PageTest"/>
+        </classes>
+    </test>
+</suite>
